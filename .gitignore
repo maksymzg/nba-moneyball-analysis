@@ -1,0 +1,21 @@
+# Data
+data/raw/*
+!data/raw/.gitkeep
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
+venv/
+.venv/
